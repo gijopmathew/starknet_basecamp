@@ -1,0 +1,20 @@
+{
+ "name": "Scaffold Stark",
+ "image": "starknetfoundation/starknet-dev:2.11.4",
+
+ // Add this line to run as the root user
+ "remoteUser": "root",
+
+ "mounts": [
+ "source=scaffold-stark-node_modules,target=${containerWorkspaceFolder}/packages/nextjs/node_modules,type=volume",
+ "source=scaffold-stark-next,target=${containerWorkspaceFolder}/packages/nextjs/.next,type=volume"
+ ],
+ "customizations": {
+ "vscode": {
+ "extensions": [
+"StarkWare.cairo1",
+ "tamasfe.even-better-toml"
+ ]
+ }
+ }
+}
